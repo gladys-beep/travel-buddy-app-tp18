@@ -63,7 +63,7 @@ Multi-screen React Native app dengan React Navigation.
 - **Expo Snack:** https://snack.expo.dev/@gladys_expo/travel-buddy-app
 
 ## Link Google Docs TP13
-https://docs.google.com/document/d/1y1I4bdb1pWJ-leKiFvcZhU57eHH36S04pWgw-1NDBsA/edit?usp=sharing
+https://docs.google.com/document/d/1wxN9q-mopkQoSFBgcRfqXi-q6gsovppW7u1H-mj1Fz8/edit?usp=sharing
 
 ## Author
 
