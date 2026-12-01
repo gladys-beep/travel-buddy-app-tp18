@@ -2,6 +2,10 @@
 
 Multi-screen React Native app dengan React Navigation.
 
+## Nama & NIM
+- Nama: Gladys Huang
+- NIM:  253303620001
+
 ## Features
 
 - Bottom Tab Navigation (Home, Search, Favorites)
@@ -39,16 +43,20 @@ Multi-screen React Native app dengan React Navigation.
 
 ### HomeScreen
 
-[Masukkan screenshot HomeScreen di sini]
+<img width="738" height="1600" alt="homescreen" src="https://github.com/user-attachments/assets/acd2d958-e85c-4846-9b02-2994ac6bae17" />
 
 ### DetailScreen
 
-[Masukkan screenshot DetailScreen di sini]
+<img width="738" height="1600" alt="destinationdetail" src="https://github.com/user-attachments/assets/013cf875-04e7-4747-83dc-cfd4cfef6841" />
 
 ### FavoritesScreen
 
-[Masukkan screenshot FavoritesScreen di sini]
+<img width="738" height="1600" alt="myfavorites" src="https://github.com/user-attachments/assets/72b23a9b-7492-4df0-a200-d70b6ddb77ab" />
+
+### SearchScreen
+
+<img width="738" height="1600" alt="searchresult" src="https://github.com/user-attachments/assets/caa909de-4862-4e95-bd0c-9ff558862363" />
 
 ## Author
 
-[Nama Kamu]
+Gladys Huang
