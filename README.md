@@ -62,7 +62,7 @@ Multi-screen React Native app dengan React Navigation.
 - **GitHub Repository:** https://github.com/gladys-beep/travel-buddy-app-tp18.git
 - **Expo Snack:** https://snack.expo.dev/@gladys_expo/travel-buddy-app
 
-## Link Google Docs TP13
+## Link Google Docs TP18
 https://docs.google.com/document/d/1wxN9q-mopkQoSFBgcRfqXi-q6gsovppW7u1H-mj1Fz8/edit?usp=sharing
 
 ## Author
