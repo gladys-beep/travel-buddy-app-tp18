@@ -59,7 +59,7 @@ Multi-screen React Native app dengan React Navigation.
 
 ## Link Project
 
-- **GitHub Repository:** https://github.com/gladys-beep/pemmobile-p06-gladys-huang.git
+- **GitHub Repository:** https://github.com/gladys-beep/travel-buddy-app-tp18.git
 - **Expo Snack:** https://snack.expo.dev/@gladys_expo/travel-buddy-app
 
 ## Link Google Docs TP13
